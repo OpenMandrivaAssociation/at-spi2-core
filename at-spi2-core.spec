@@ -21,11 +21,11 @@
 Summary:	Protocol definitions and daemon for D-Bus at-spi
 Name:		at-spi2-core
 Version:	2.62.2
-Release:	1
+Release:	2
 Epoch:		1
 Group:		System/Libraries
 License:	LGPLv2+
-Url:		https://www.linuxfoundation.org/en/AT-SPI_on_D-Bus
+Url:		https://wiki.gnome.org/Accessibility
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/at-spi2-core/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	intltool
